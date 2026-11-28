@@ -8,7 +8,8 @@ const USER = "asxxb";
 const EXCLUDED_REPOS = new Set([
   "Thegiantsaint/hackrealm",
   "asxxb/pysong",
-  "TanbirRamim/open-source-radar"
+  "TanbirRamim/open-source-radar",
+  "The-last-signal-project/The-last-signal-"
 ].map(r => r.toLowerCase()));
 
 // PRs into your own repos/forks (e.g. asxxb/leveldb) are usually duplicates
