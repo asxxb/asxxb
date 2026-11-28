@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="react-native PR #60360: fix(fabric): read hitSlop for all ViewKind children in getContentBoun…">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="react-native PR #60360: fix(fabric): read hitSlop for all ViewKind children in getContentBounds">
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .card { fill: #0d1117; stroke: #30363d; }
@@ -39,7 +39,7 @@
   <line class="divider" x1="20" y1="68" x2="420" y2="68"/>
 
   <text x="20" y="92" class="title">fix(fabric): read hitSlop for all ViewKind</text>
-  <text x="20" y="112" class="title">children in getContentBoun…</text>
+  <text x="20" y="112" class="title">children in getContentBounds</text>
 
   <text x="20" y="152">
     <tspan class="add">+87</tspan>
