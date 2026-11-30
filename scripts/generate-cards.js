@@ -8,6 +8,7 @@ const USER = "asxxb";
 const EXCLUDED_REPOS = new Set([
   "Thegiantsaint/hackrealm",
   "asxxb/pysong",
+  "asxxb/yt-dlp",
   "TanbirRamim/open-source-radar",
   "The-last-signal-project/The-last-signal-"
 ].map(r => r.toLowerCase()));
