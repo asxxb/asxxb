@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="redhat-et/ripwire (Open): PR #854 - fix(build): AppleClang 16 failed on InternedTextOf formatter and ranges::find_last_if">
+  <title>redhat-et/ripwire (Open): PR #854 - fix(build): AppleClang 16 failed on InternedTextOf formatter and ranges::find_last_if</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .owner { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .repo { fill: #1f2328; }
+      .owner { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="repo">ripwire</text>
+    <text x="84" y="49" class="owner">redhat-et</text>
+    <text x="84" y="69" class="title">fix(build): AppleClang 1...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>

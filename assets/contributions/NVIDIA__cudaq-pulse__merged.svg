@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="NVIDIA/cudaq-pulse: 3 merged PRs, latest: Report missing script or module in one line from CLI launcher">
+  <title>NVIDIA/cudaq-pulse: 3 merged PRs, latest: Report missing script or module in one line from CLI launcher</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #a371f7; stroke: #a371f7; }
+    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .owner { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #a371f7; }
+    .count-pill { fill: #a371f7; fill-opacity: 0.15; stroke: #a371f7; stroke-opacity: 0.4; }
+    .count-text { fill: #a371f7; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #8250df; stroke: #8250df; }
+      .repo { fill: #1f2328; }
+      .owner { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #8250df; }
+      .count-pill { fill: #8250df; stroke: #8250df; }
+      .count-text { fill: #8250df; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="repo">cudaq-pulse</text>
+    <text x="84" y="49" class="owner">NVIDIA</text>
+    <text x="84" y="69" class="title">Report missing script or...</text>
+
+    <rect x="217" y="14" width="25" height="18" rx="9" class="count-pill"/>
+    <text x="229.5" y="23" dominant-baseline="central" text-anchor="middle" class="count-text">x3</text>
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/>
+    </svg>
+  </g>
+</svg>

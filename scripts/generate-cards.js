@@ -17,9 +17,11 @@ const EXCLUDED_REPOS = new Set([
 // of the upstream PR. Set to true if you want them shown anyway.
 const INCLUDE_OWN_REPOS = false;
 
-// Max cards shown (keep it even for the 2-column layout).
-const MAX_CARDS = 12;
-const COLUMNS = 2;
+// Max cards shown (keep it a multiple of COLUMNS).
+const MAX_CARDS = 36;
+const COLUMNS = 3;
+const SHOW_STATUSES = ["Merged", "Open", "Closed"];
+const FEATURED_OWNERS = ["NVIDIA", "microsoft", "freeCodeCamp", "gql-go"];
 
 const API = "https://api.github.com";
 const OUTPUT = "assets/contributions";
@@ -33,11 +35,29 @@ const headers = {
   "X-GitHub-Api-Version": "2022-11-28",
 };
 
-// GitHub's own state colors.
+// GitHub's own state colors & Octicon paths (16x16 viewBox).
 const STATUS = {
-  Merged: { color: "#a371f7", order: 0 },
-  Open: { color: "#3fb950", order: 1 },
-  Closed: { color: "#f85149", order: 2 },
+  Merged: {
+    color: "#a371f7",
+    lightColor: "#8250df",
+    order: 0,
+    query: "merged",
+    iconPath: "M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z",
+  },
+  Open: {
+    color: "#3fb950",
+    lightColor: "#1a7f37",
+    order: 1,
+    query: "open",
+    iconPath: "M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z",
+  },
+  Closed: {
+    color: "#6e7681",
+    lightColor: "#6e7781",
+    order: 2,
+    query: "closed+is%3Aunmerged",
+    iconPath: "M3.25 1A2.25 2.25 0 0 1 4 5.372v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.251 2.251 0 0 1 3.25 1Zm9.5 14a2.25 2.25 0 1 1 0-4.5 2.25 2.25 0 0 1 0 4.5Zm0-3a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5ZM3.25 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm9.5-7.75v3.25a.75.75 0 0 1-1.5 0V4.25a.75.75 0 0 1 1.5 0Zm-1.53 3.97a.75.75 0 0 1 1.06 0l1.22 1.22 1.22-1.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L14.56 10.5l1.22 1.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L13.5 11.56l-1.22 1.22a.749.749 0 0 1-.326-.734.749.749 0 0 1 .215-.326l1.22-1.22-1.22-1.22a.75.75 0 0 1 0-1.06Z",
+  },
 };
 
 // ───────────── Helpers ─────────────
@@ -69,46 +89,13 @@ function cleanText(value = "") {
     .trim();
 }
 
-// Word-wrap into at most `maxLines` lines, adding "…" if text is cut.
-function wrap(text, maxChars, maxLines) {
-  const words = text.split(" ");
-  const lines = [];
-  let line = "";
-
-  for (let i = 0; i < words.length; i++) {
-    const word = words[i];
-    const next = line ? `${line} ${word}` : word;
-
-    if (next.length <= maxChars) {
-      line = next;
-      continue;
-    }
-
-    if (line) lines.push(line);
-    line = word.length > maxChars ? word.slice(0, maxChars - 1) + "…" : word;
-
-    if (lines.length === maxLines) break;
-  }
-
-  if (lines.length < maxLines && line) lines.push(line);
-
-  const consumed = lines.join(" ").replace(/…$/, "").length;
-  if (lines.length === maxLines && consumed < text.length - 1) {
-    const last = lines[maxLines - 1].replace(/…$/, "");
-    lines[maxLines - 1] =
-      (last.length > maxChars - 1 ? last.slice(0, maxChars - 1) : last).trimEnd() + "…";
-  }
-
-  return lines.slice(0, maxLines);
-}
-
-function formatDate(iso) {
-  return new Date(iso).toLocaleDateString("en-US", {
-    month: "short",
-    day: "numeric",
-    year: "numeric",
-    timeZone: "UTC",
-  });
+// Truncate a single line to fit within `maxWidthPx` using estimated glyph widths.
+function truncate(text, maxWidthPx, fontSize, isBold = false) {
+  const charWidth = fontSize * (isBold ? 0.6 : 0.55);
+  const maxChars = Math.floor(maxWidthPx / charWidth);
+  if (text.length <= maxChars) return text;
+  if (maxChars <= 3) return "...";
+  return text.slice(0, maxChars - 3).trimEnd() + "...";
 }
 
 const avatarCache = new Map();
@@ -138,90 +125,115 @@ function getAvatarDataUri(owner) {
 }
 
 // ───────────── Card ─────────────
-const W = 440;
-const H = 170;
+const W = 280;
+const H = 92;
 const FONT = `-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif`;
 
-async function createCard(pr) {
-  const { owner, repo, status, color } = pr;
+async function createCard(group) {
+  const { owner, repo, status, prs: groupPrs, latest } = group;
+  const count = groupPrs.length;
+  const st = STATUS[status];
+  const isClosed = status === "Closed";
   const avatar = await getAvatarDataUri(owner);
 
+  const avSize = 56;
+  const avX = 16;
+  const avY = (H - avSize) / 2;
+
   const avatarMarkup = avatar
-    ? `<clipPath id="av"><rect x="20" y="18" width="40" height="40" rx="9"/></clipPath>
-  <image href="${avatar}" x="20" y="18" width="40" height="40"
+    ? `<clipPath id="av"><rect x="${avX}" y="${avY}" width="${avSize}" height="${avSize}" rx="12"/></clipPath>
+  <image href="${avatar}" x="${avX}" y="${avY}" width="${avSize}" height="${avSize}"
     clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>`
-    : `<rect x="20" y="18" width="40" height="40" rx="9" class="avfallback"/>
-  <text x="40" y="44" text-anchor="middle" class="initial">${escapeXml(owner[0].toUpperCase())}</text>`;
+    : `<rect x="${avX}" y="${avY}" width="${avSize}" height="${avSize}" rx="12" class="avfallback"/>
+  <text x="${avX + avSize / 2}" y="${avY + avSize / 2}" dominant-baseline="central" text-anchor="middle" class="initial">${escapeXml(owner[0].toUpperCase())}</text>`;
 
-  const titleLines = wrap(cleanText(pr.title), 46, 2);
-  const titleMarkup = titleLines
-    .map((line, i) =>
-      `<text x="20" y="${92 + i * 20}" class="title">${escapeXml(line)}</text>`)
-    .join("\n  ");
+  const iconSize = 18;
+  const iconX = W - 14 - iconSize;
+  const iconY = 14;
 
-  const pillW = 86;
-  const pillX = W - 20 - pillW;
+  let pillMarkup = "";
+  let headerRightLimit = iconX - 8;
 
-  const files = pr.changedFiles === 1 ? "1 file" : `${pr.changedFiles} files`;
+  if (count > 1) {
+    const pillLabel = `x${count}`;
+    const pillW = Math.max(24, Math.round(pillLabel.length * 6.5 + 12));
+    const pillX = iconX - 6 - pillW;
+    headerRightLimit = pillX - 8;
+    pillMarkup = `<rect x="${pillX}" y="${iconY}" width="${pillW}" height="18" rx="9" class="count-pill"/>
+    <text x="${pillX + pillW / 2}" y="${iconY + 9}" dominant-baseline="central" text-anchor="middle" class="count-text">${pillLabel}</text>`;
+  }
 
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(`${repo} PR #${pr.number}: ${pr.title}`)}">
+  const textX = avX + avSize + 12; // 84
+  const headerMaxWidth = headerRightLimit - textX;
+  const titleMaxWidth = W - 14 - textX; // 182
+
+  const repoText = truncate(repo, headerMaxWidth, 15, true);
+  const ownerText = truncate(owner, headerMaxWidth, 11, false);
+  const titleText = truncate(cleanText(latest.title), titleMaxWidth, 12, false);
+
+  const alt = count === 1
+    ? `${owner}/${repo} (${status}): PR #${latest.number} - ${latest.title}`
+    : `${owner}/${repo}: ${count} ${status.toLowerCase()} PRs, latest: ${latest.title}`;
+
+  const url = count === 1
+    ? latest.url
+    : `https://github.com/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/pulls?q=is%3Apr+author%3A${encodeURIComponent(USER)}+is%3A${st.query}`;
+
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(alt)}">
+  <title>${escapeXml(alt)}</title>
   <style>
     text { font-family: ${FONT}; }
-    .card { fill: #0d1117; stroke: #30363d; }
-    .divider { stroke: #21262d; }
-    .repo { fill: #f0f6fc; font-size: 16px; font-weight: 600; }
-    .owner, .meta { fill: #8b949e; font-size: 12px; }
-    .title { fill: #e6edf3; font-size: 14px; font-weight: 600; }
-    .add { fill: #3fb950; font-size: 12px; font-weight: 600; }
-    .del { fill: #f85149; font-size: 12px; font-weight: 600; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: ${st.color}; stroke: ${st.color}; }
+    .repo { fill: ${isClosed ? "#8b949e" : "#f0f6fc"}; font-size: 15px; font-weight: 600; }
+    .owner { fill: #8b949e; font-size: 11px; }
+    .title { fill: ${isClosed ? "#8b949e" : "#e6edf3"}; font-size: 12px; }
+    .status-icon { fill: ${st.color}; }
+    .count-pill { fill: ${st.color}; fill-opacity: 0.15; stroke: ${st.color}; stroke-opacity: 0.4; }
+    .count-text { fill: ${st.color}; font-size: 10px; font-weight: 600; }
     .avfallback { fill: #21262d; }
-    .initial { fill: #f0f6fc; font-size: 18px; font-weight: 600; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
     @media (prefers-color-scheme: light) {
-      .card { fill: #ffffff; stroke: #d0d7de; }
-      .divider { stroke: #eaeef2; }
-      .repo, .initial { fill: #1f2328; }
-      .owner, .meta { fill: #59636e; }
-      .title { fill: #1f2328; }
+      .card { fill: #ffffff; }
+      .card-tint { fill: ${st.lightColor}; stroke: ${st.lightColor}; }
+      .repo { fill: ${isClosed ? "#6e7781" : "#1f2328"}; }
+      .owner { fill: #59636e; }
+      .title { fill: ${isClosed ? "#6e7781" : "#1f2328"}; }
+      .status-icon { fill: ${st.lightColor}; }
+      .count-pill { fill: ${st.lightColor}; stroke: ${st.lightColor}; }
+      .count-text { fill: ${st.lightColor}; }
+      .initial { fill: #1f2328; }
       .avfallback { fill: #eaeef2; }
-      .add { fill: #1a7f37; }
-      .del { fill: #cf222e; }
     }
   </style>
 
-  <rect class="card" x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14"/>
+  <rect class="card" x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
 
-  ${avatarMarkup}
+  <g${isClosed ? ' opacity="0.7"' : ""}>
+    ${avatarMarkup}
 
-  <text x="72" y="35" class="repo">${escapeXml(repo.length > 24 ? repo.slice(0, 23) + "…" : repo)}</text>
-  <text x="72" y="52" class="owner">${escapeXml(owner)}</text>
+    <text x="${textX}" y="33" class="repo">${escapeXml(repoText)}</text>
+    <text x="${textX}" y="49" class="owner">${escapeXml(ownerText)}</text>
+    <text x="${textX}" y="69" class="title">${escapeXml(titleText)}</text>
 
-  <rect x="${pillX}" y="20" width="${pillW}" height="26" rx="13"
-    fill="${color}" fill-opacity="0.15" stroke="${color}" stroke-opacity="0.5"/>
-  <circle cx="${pillX + 18}" cy="33" r="4" fill="${color}"/>
-  <text x="${pillX + 30}" y="37.5" fill="${color}" font-size="12" font-weight="600">${status}</text>
-
-  <line class="divider" x1="20" y1="68" x2="${W - 20}" y2="68"/>
-
-  ${titleMarkup}
-
-  <text x="20" y="152">
-    <tspan class="add">+${pr.additions}</tspan>
-    <tspan class="del" dx="8">−${pr.deletions}</tspan>
-    <tspan class="meta" dx="10">· ${files}</tspan>
-  </text>
-  <text x="${W - 20}" y="152" text-anchor="end" class="meta">#${pr.number} · ${formatDate(pr.date)}</text>
+    ${pillMarkup}
+    <svg x="${iconX}" y="${iconY}" width="${iconSize}" height="${iconSize}" viewBox="0 0 16 16" class="status-icon">
+      <path d="${st.iconPath}"/>
+    </svg>
+  </g>
 </svg>`;
 
   // Stable filename → no pointless diffs when the order changes.
   const safe = s => s.replace(/[^a-zA-Z0-9_.-]/g, "_");
-  const filename = `${safe(owner)}__${safe(repo)}__${pr.number}.svg`;
+  const filename = `${safe(owner)}__${safe(repo)}__${status.toLowerCase()}.svg`;
   fs.writeFileSync(path.join(OUTPUT, filename), svg, "utf8");
 
   return {
     filename,
     image: `./${OUTPUT}/${filename}`,
-    url: pr.url,
-    alt: `${owner}/${repo} PR #${pr.number}: ${pr.title}`,
+    url,
+    alt,
   };
 }
 
@@ -278,18 +290,46 @@ async function main() {
     })
   );
 
-  // Merged first, then open, then closed; newest first within each group.
-  prs.sort((a, b) =>
-    STATUS[a.status].order - STATUS[b.status].order ||
-    new Date(b.updated) - new Date(a.updated)
-  );
-
   const counts = { Merged: 0, Open: 0, Closed: 0 };
   for (const pr of prs) counts[pr.status]++;
 
-  const shown = prs.slice(0, MAX_CARDS);
+  // Group by owner/repo and status (case-insensitive), keeping newest PR first.
+  const allowedStatuses = new Set(SHOW_STATUSES.map(s => s.toLowerCase()));
+  const groupMap = new Map();
+  for (const pr of prs) {
+    if (!allowedStatuses.has(pr.status.toLowerCase())) continue;
+    const key = `${pr.owner.toLowerCase()}/${pr.repo.toLowerCase()}__${pr.status.toLowerCase()}`;
+    if (!groupMap.has(key)) {
+      groupMap.set(key, {
+        owner: pr.owner,
+        repo: pr.repo,
+        status: pr.status,
+        prs: [],
+      });
+    }
+    groupMap.get(key).prs.push(pr);
+  }
+
+  const groups = Array.from(groupMap.values());
+  for (const g of groups) {
+    g.prs.sort((a, b) => new Date(b.updated) - new Date(a.updated));
+    g.latest = g.prs[0];
+  }
+
+  // Merged first, then open, then closed; featured owners pinned inside each status, newest first.
+  const featured = new Set(FEATURED_OWNERS.map(o => o.toLowerCase()));
+  groups.sort((a, b) => {
+    const statusDiff = STATUS[a.status].order - STATUS[b.status].order;
+    if (statusDiff !== 0) return statusDiff;
+    const aFeat = featured.has(a.owner.toLowerCase()) ? 0 : 1;
+    const bFeat = featured.has(b.owner.toLowerCase()) ? 0 : 1;
+    if (aFeat !== bFeat) return aFeat - bFeat;
+    return new Date(b.latest.updated) - new Date(a.latest.updated);
+  });
+
+  const shown = groups.slice(0, MAX_CARDS);
   const cards = [];
-  for (const pr of shown) cards.push(await createCard(pr));
+  for (const group of shown) cards.push(await createCard(group));
 
   // Remove SVGs that are no longer used.
   const keep = new Set(cards.map(c => c.filename));
@@ -317,10 +357,9 @@ async function main() {
   ].filter(Boolean).join(" · ");
 
   const allLink = `https://github.com/search?q=${encodeURIComponent(`author:${USER} type:pr is:public`)}&type=pullrequests`;
+  const coveredCount = shown.reduce((sum, g) => sum + g.prs.length, 0);
 
-  const footer = prs.length > shown.length
-    ? `<sub>Showing ${shown.length} of ${prs.length} public pull requests · <a href="${allLink}">see all</a> · updated automatically</sub>`
-    : `<sub>Showing ${shown.length} public pull requests · updated automatically</sub>`;
+  const footer = `<sub>Showing ${cards.length} cards covering ${coveredCount} of ${prs.length} public pull requests · <a href="${allLink}">see all</a> · updated automatically</sub>`;
 
   const section = cards.length
     ? [
