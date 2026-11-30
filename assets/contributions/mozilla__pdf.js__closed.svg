@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="mozilla/pdf.js (Closed): PR #22610 - Render zero-length subpaths with round line caps (issue 22599)">
+  <title>mozilla/pdf.js (Closed): PR #22610 - Render zero-length subpaths with round line caps (issue 22599)</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #6e7681; stroke: #6e7681; }
+    .repo { fill: #8b949e; font-size: 15px; font-weight: 600; }
+    .owner { fill: #8b949e; font-size: 11px; }
+    .title { fill: #8b949e; font-size: 12px; }
+    .status-icon { fill: #6e7681; }
+    .count-pill { fill: #6e7681; fill-opacity: 0.15; stroke: #6e7681; stroke-opacity: 0.4; }
+    .count-text { fill: #6e7681; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #6e7781; stroke: #6e7781; }
+      .repo { fill: #6e7781; }
+      .owner { fill: #59636e; }
+      .title { fill: #6e7781; }
+      .status-icon { fill: #6e7781; }
+      .count-pill { fill: #6e7781; stroke: #6e7781; }
+      .count-text { fill: #6e7781; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g opacity="0.7">
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAIAAAABc2X6AAADQklEQVR4nOzbzU8bRxQA8PnY3ZndtcFQagmpVSV6qVTqirZISEhFoKpI7aFSP889tVKPHHrqEfV/6Lm55JIcUUikyDkgxC0gDrmAEEqUEMcIjHd29mMilAy28ULArGEN773LvAUt/vHmGQ+WjWKxiG5SEL0AMIABDGAAAxjAAAYwgAEMYAADGMAABnCvgg296DzE11xxrCtkrfi0GuuqJfwvrfg9qqtzB6nGbMXX1dWBa3/2x8UGozD3klalrlrC+yUnv+K6OneYj/2Lg2GGYYbfOcOnpEIINaYbIYWQUknTfWpi3H4to2B/gu3/PaAr1PdvtW++qqszxe78YPgp01XmwcjEKt+YGiwVqZ21w8pAcozFQ50/q18FuKMIPjbEt46YsdVAytpsgaMB4k/bYtoOPzGT5/b843/ZYLodOrdrukLkRaSXjYgGiZzgYooHnzNkJDl9Za75bMlnS0JfyirY3AjN//Z01RKKIX/S9r53glEL0SRnpMw1yRfrrCxIPY3mXgI4MZWF9v/q96dslUt6FaCQ8UTy+x4re7SS/BK118AOEd857VNKtwL20ONlYWyG+hq6DuCTsjBXOenUkWKQk7902Vn/2Q1GDJXyXbPQ4UCRShQPHf/R3m9579cc3Qr5Yp0/8OhOV7pNXdfV6w6j/lNOuY2dwu/V6fOEPz9HiQNk3zkw1yUycPSBgUjTMGOsCjT4gns/unKMKZvQZxH2VY93GCEcIbZyeLiN81iOc3+Sy3GmnKb5IjgosaDEan/0mas+W/atZUG3o+NPdD3R4ebEEhkbIS8L++4BfRoqmxz+L6G55xTHw4Yc594PbvShwR+JnuxwexBP2QueveBF7xNv1hGzTjzc+tgwTuUgkRXwUdCdOPd/zb1VC0YtMWOLb2xkk7bvukbgt+1UyFqV1qqMPjKCUu+ch2XJOvg9r6tOIhwx9bIXwHE/CT5j6d/3AknSv2W288aBu7ulSSWylkRqj3Uz0Musgq31wPrnla5gS1/FlgYwgAEMYAADGMAABjCAAQzgM4HxxT9dGheIavq9kb0Yd/Hdvwych8lu19/ygy3d+ZYGMIABDGAAAxjAAAYwgAEMYADfcPAb8OsBACpr+rW3Jr1rAAAAAElFTkSuQmCC" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="repo">pdf.js</text>
+    <text x="84" y="49" class="owner">mozilla</text>
+    <text x="84" y="69" class="title">Render zero-length subpa...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M3.25 1A2.25 2.25 0 0 1 4 5.372v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.251 2.251 0 0 1 3.25 1Zm9.5 14a2.25 2.25 0 1 1 0-4.5 2.25 2.25 0 0 1 0 4.5Zm0-3a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5ZM3.25 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm9.5-7.75v3.25a.75.75 0 0 1-1.5 0V4.25a.75.75 0 0 1 1.5 0Zm-1.53 3.97a.75.75 0 0 1 1.06 0l1.22 1.22 1.22-1.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L14.56 10.5l1.22 1.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L13.5 11.56l-1.22 1.22a.749.749 0 0 1-.326-.734.749.749 0 0 1 .215-.326l1.22-1.22-1.22-1.22a.75.75 0 0 1 0-1.06Z"/>
+    </svg>
+  </g>
+</svg>

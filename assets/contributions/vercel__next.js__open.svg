@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="vercel/next.js (Open): PR #100359 - fix: recover routes after watchpack eperm">
+  <title>vercel/next.js (Open): PR #100359 - fix: recover routes after watchpack eperm</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .owner { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .repo { fill: #1f2328; }
+      .owner { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAIAAAABc2X6AAABSUlEQVR4nOzVwW2DMBSH8TrqjR0szwG7eI3ePQYDwCzewyv0SqpSvUaidRogTfQe398XwJGi3+k7vRxsgAEDBgwYMGDAgAEDBgwYMGDAgAEDBnxw8Axu5snbAcBv8+TN+rz37/O89/LN9MZxPM8bhkG+2V3XddM0nWVt28qNxTnncs6C/Tw5Z+ec3JtbjFGkl8UY5d7WmqYppQjzslLKsxL1v0spiXG5lJL8ysq+UiTA5Qwm6jtFtWMqUYsU1Y6RRP1MUW1GEvVrimpHfaJqKapNfaKupMhgoq6nyGCi/kyRqUTdmCIjibo9RUYStSpF6hO1NkXqE7UhRYoTtS1FihO1OUUqE7UzRcoStT9FyhJ1lxQ9IFGv8rB3IYS+7+XtzgshyCNbudMz/xwwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDFg3+GMA4rkEOt3iMFIAAAAASUVORK5CYII=" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="repo">next.js</text>
+    <text x="84" y="49" class="owner">vercel</text>
+    <text x="84" y="69" class="title">fix: recover routes afte...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="pixijs/pixijs (Open): PR #12306 - Fix canvas text drop-shadow artifacts below resolution 1">
+  <title>pixijs/pixijs (Open): PR #12306 - Fix canvas text drop-shadow artifacts below resolution 1</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .owner { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .repo { fill: #1f2328; }
+      .owner { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="repo">pixijs</text>
+    <text x="84" y="49" class="owner">pixijs</text>
+    <text x="84" y="69" class="title">Fix canvas text drop-sha...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>

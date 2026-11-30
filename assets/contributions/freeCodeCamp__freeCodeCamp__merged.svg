@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="freeCodeCamp/freeCodeCamp (Merged): PR #70853 - fix(curriculum): correct queue lab hints">
+  <title>freeCodeCamp/freeCodeCamp (Merged): PR #70853 - fix(curriculum): correct queue lab hints</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #a371f7; stroke: #a371f7; }
+    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .owner { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #a371f7; }
+    .count-pill { fill: #a371f7; fill-opacity: 0.15; stroke: #a371f7; stroke-opacity: 0.4; }
+    .count-text { fill: #a371f7; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #8250df; stroke: #8250df; }
+      .repo { fill: #1f2328; }
+      .owner { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #8250df; }
+      .count-pill { fill: #8250df; stroke: #8250df; }
+      .count-text { fill: #8250df; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/jpeg;base64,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" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="repo">freeCodeCamp</text>
+    <text x="84" y="49" class="owner">freeCodeCamp</text>
+    <text x="84" y="69" class="title">fix(curriculum): correct...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/>
+    </svg>
+  </g>
+</svg>
