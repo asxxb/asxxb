@@ -4,8 +4,8 @@
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .card { fill: #0d1117; }
     .card-tint { fill: #3fb950; stroke: #3fb950; }
-    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
-    .owner { fill: #8b949e; font-size: 11px; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
     .title { fill: #e6edf3; font-size: 12px; }
     .status-icon { fill: #3fb950; }
     .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
@@ -15,8 +15,8 @@
     @media (prefers-color-scheme: light) {
       .card { fill: #ffffff; }
       .card-tint { fill: #1a7f37; stroke: #1a7f37; }
-      .repo { fill: #1f2328; }
-      .owner { fill: #59636e; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
       .title { fill: #1f2328; }
       .status-icon { fill: #1a7f37; }
       .count-pill { fill: #1a7f37; stroke: #1a7f37; }
@@ -34,8 +34,8 @@
   <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAIAAAABc2X6AAABSUlEQVR4nOzVwW2DMBSH8TrqjR0szwG7eI3ePQYDwCzewyv0SqpSvUaidRogTfQe398XwJGi3+k7vRxsgAEDBgwYMGDAgAEDBgwYMGDAgAEDBnxw8Axu5snbAcBv8+TN+rz37/O89/LN9MZxPM8bhkG+2V3XddM0nWVt28qNxTnncs6C/Tw5Z+ec3JtbjFGkl8UY5d7WmqYppQjzslLKsxL1v0spiXG5lJL8ysq+UiTA5Qwm6jtFtWMqUYsU1Y6RRP1MUW1GEvVrimpHfaJqKapNfaKupMhgoq6nyGCi/kyRqUTdmCIjibo9RUYStSpF6hO1NkXqE7UhRYoTtS1FihO1OUUqE7UzRcoStT9FyhJ1lxQ9IFGv8rB3IYS+7+XtzgshyCNbudMz/xwwYMCAAQMGDBgwYMCAAQMGDBgwYMCAAQMGDFg3+GMA4rkEOt3iMFIAAAAASUVORK5CYII=" x="16" y="18" width="56" height="56"
     clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
 
-    <text x="84" y="33" class="repo">next.js</text>
-    <text x="84" y="49" class="owner">vercel</text>
+    <text x="84" y="33" class="owner">vercel</text>
+    <text x="84" y="49" class="repo">next.js</text>
     <text x="84" y="69" class="title">fix: recover routes afte...</text>
 
     

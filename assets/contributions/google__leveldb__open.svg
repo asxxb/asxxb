@@ -4,8 +4,8 @@
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .card { fill: #0d1117; }
     .card-tint { fill: #3fb950; stroke: #3fb950; }
-    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
-    .owner { fill: #8b949e; font-size: 11px; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
     .title { fill: #e6edf3; font-size: 12px; }
     .status-icon { fill: #3fb950; }
     .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
@@ -15,8 +15,8 @@
     @media (prefers-color-scheme: light) {
       .card { fill: #ffffff; }
       .card-tint { fill: #1a7f37; stroke: #1a7f37; }
-      .repo { fill: #1f2328; }
-      .owner { fill: #59636e; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
       .title { fill: #1f2328; }
       .status-icon { fill: #1a7f37; }
       .count-pill { fill: #1a7f37; stroke: #1a7f37; }
@@ -34,8 +34,8 @@
   <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
     clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
 
-    <text x="84" y="33" class="repo">leveldb</text>
-    <text x="84" y="49" class="owner">google</text>
+    <text x="84" y="33" class="owner">google</text>
+    <text x="84" y="49" class="repo">leveldb</text>
     <text x="84" y="69" class="title">Fix POSIX duplicate lock...</text>
 
     

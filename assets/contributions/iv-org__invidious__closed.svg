@@ -4,8 +4,8 @@
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .card { fill: #0d1117; }
     .card-tint { fill: #6e7681; stroke: #6e7681; }
-    .repo { fill: #8b949e; font-size: 15px; font-weight: 600; }
-    .owner { fill: #8b949e; font-size: 11px; }
+    .owner { fill: #8b949e; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
     .title { fill: #8b949e; font-size: 12px; }
     .status-icon { fill: #6e7681; }
     .count-pill { fill: #6e7681; fill-opacity: 0.15; stroke: #6e7681; stroke-opacity: 0.4; }
@@ -15,8 +15,8 @@
     @media (prefers-color-scheme: light) {
       .card { fill: #ffffff; }
       .card-tint { fill: #6e7781; stroke: #6e7781; }
-      .repo { fill: #6e7781; }
-      .owner { fill: #59636e; }
+      .owner { fill: #6e7781; }
+      .repo { fill: #59636e; }
       .title { fill: #6e7781; }
       .status-icon { fill: #6e7781; }
       .count-pill { fill: #6e7781; stroke: #6e7781; }
@@ -34,8 +34,8 @@
   <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
     clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
 
-    <text x="84" y="33" class="repo">invidious</text>
-    <text x="84" y="49" class="owner">iv-org</text>
+    <text x="84" y="33" class="owner">iv-org</text>
+    <text x="84" y="49" class="repo">invidious</text>
     <text x="84" y="69" class="title">Use a shared TLS context...</text>
 
     

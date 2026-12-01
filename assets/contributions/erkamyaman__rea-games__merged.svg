@@ -4,8 +4,8 @@
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .card { fill: #0d1117; }
     .card-tint { fill: #a371f7; stroke: #a371f7; }
-    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
-    .owner { fill: #8b949e; font-size: 11px; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
     .title { fill: #e6edf3; font-size: 12px; }
     .status-icon { fill: #a371f7; }
     .count-pill { fill: #a371f7; fill-opacity: 0.15; stroke: #a371f7; stroke-opacity: 0.4; }
@@ -15,8 +15,8 @@
     @media (prefers-color-scheme: light) {
       .card { fill: #ffffff; }
       .card-tint { fill: #8250df; stroke: #8250df; }
-      .repo { fill: #1f2328; }
-      .owner { fill: #59636e; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
       .title { fill: #1f2328; }
       .status-icon { fill: #8250df; }
       .count-pill { fill: #8250df; stroke: #8250df; }
@@ -34,8 +34,8 @@
   <image href="data:image/jpeg;base64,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" x="16" y="18" width="56" height="56"
     clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
 
-    <text x="84" y="33" class="repo">rea-games</text>
-    <text x="84" y="49" class="owner">erkamyaman</text>
+    <text x="84" y="33" class="owner">erkamyaman</text>
+    <text x="84" y="49" class="repo">rea-games</text>
     <text x="84" y="69" class="title">docs: use inputs label i...</text>
 
     
