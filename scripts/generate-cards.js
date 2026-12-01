@@ -167,8 +167,8 @@ async function createCard(group) {
   const headerMaxWidth = headerRightLimit - textX;
   const titleMaxWidth = W - 14 - textX; // 182
 
-  const repoText = truncate(repo, headerMaxWidth, 15, true);
-  const ownerText = truncate(owner, headerMaxWidth, 11, false);
+  const ownerText = truncate(owner, headerMaxWidth, 15, true);
+  const repoText = truncate(repo, headerMaxWidth, 11, false);
   const titleText = truncate(cleanText(latest.title), titleMaxWidth, 12, false);
 
   const alt = count === 1
@@ -185,8 +185,8 @@ async function createCard(group) {
     text { font-family: ${FONT}; }
     .card { fill: #0d1117; }
     .card-tint { fill: ${st.color}; stroke: ${st.color}; }
-    .repo { fill: ${isClosed ? "#8b949e" : "#f0f6fc"}; font-size: 15px; font-weight: 600; }
-    .owner { fill: #8b949e; font-size: 11px; }
+    .owner { fill: ${isClosed ? "#8b949e" : "#f0f6fc"}; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
     .title { fill: ${isClosed ? "#8b949e" : "#e6edf3"}; font-size: 12px; }
     .status-icon { fill: ${st.color}; }
     .count-pill { fill: ${st.color}; fill-opacity: 0.15; stroke: ${st.color}; stroke-opacity: 0.4; }
@@ -196,8 +196,8 @@ async function createCard(group) {
     @media (prefers-color-scheme: light) {
       .card { fill: #ffffff; }
       .card-tint { fill: ${st.lightColor}; stroke: ${st.lightColor}; }
-      .repo { fill: ${isClosed ? "#6e7781" : "#1f2328"}; }
-      .owner { fill: #59636e; }
+      .owner { fill: ${isClosed ? "#6e7781" : "#1f2328"}; }
+      .repo { fill: #59636e; }
       .title { fill: ${isClosed ? "#6e7781" : "#1f2328"}; }
       .status-icon { fill: ${st.lightColor}; }
       .count-pill { fill: ${st.lightColor}; stroke: ${st.lightColor}; }
@@ -213,8 +213,8 @@ async function createCard(group) {
   <g${isClosed ? ' opacity="0.7"' : ""}>
     ${avatarMarkup}
 
-    <text x="${textX}" y="33" class="repo">${escapeXml(repoText)}</text>
-    <text x="${textX}" y="49" class="owner">${escapeXml(ownerText)}</text>
+    <text x="${textX}" y="33" class="owner">${escapeXml(ownerText)}</text>
+    <text x="${textX}" y="49" class="repo">${escapeXml(repoText)}</text>
     <text x="${textX}" y="69" class="title">${escapeXml(titleText)}</text>
 
     ${pillMarkup}

@@ -4,8 +4,8 @@
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .card { fill: #0d1117; }
     .card-tint { fill: #3fb950; stroke: #3fb950; }
-    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
-    .owner { fill: #8b949e; font-size: 11px; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
     .title { fill: #e6edf3; font-size: 12px; }
     .status-icon { fill: #3fb950; }
     .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
@@ -15,8 +15,8 @@
     @media (prefers-color-scheme: light) {
       .card { fill: #ffffff; }
       .card-tint { fill: #1a7f37; stroke: #1a7f37; }
-      .repo { fill: #1f2328; }
-      .owner { fill: #59636e; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
       .title { fill: #1f2328; }
       .status-icon { fill: #1a7f37; }
       .count-pill { fill: #1a7f37; stroke: #1a7f37; }
@@ -34,8 +34,8 @@
   <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
     clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
 
-    <text x="84" y="33" class="repo">rustdesk</text>
-    <text x="84" y="49" class="owner">rustdesk</text>
+    <text x="84" y="33" class="owner">rustdesk</text>
+    <text x="84" y="49" class="repo">rustdesk</text>
     <text x="84" y="69" class="title">fix(clipboard): avoid tr...</text>
 
     

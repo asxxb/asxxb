@@ -4,8 +4,8 @@
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .card { fill: #0d1117; }
     .card-tint { fill: #a371f7; stroke: #a371f7; }
-    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
-    .owner { fill: #8b949e; font-size: 11px; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
     .title { fill: #e6edf3; font-size: 12px; }
     .status-icon { fill: #a371f7; }
     .count-pill { fill: #a371f7; fill-opacity: 0.15; stroke: #a371f7; stroke-opacity: 0.4; }
@@ -15,8 +15,8 @@
     @media (prefers-color-scheme: light) {
       .card { fill: #ffffff; }
       .card-tint { fill: #8250df; stroke: #8250df; }
-      .repo { fill: #1f2328; }
-      .owner { fill: #59636e; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
       .title { fill: #1f2328; }
       .status-icon { fill: #8250df; }
       .count-pill { fill: #8250df; stroke: #8250df; }
@@ -34,8 +34,8 @@
   <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABTklEQVR42u3aMUoDURSF4RMRy4CdZXAZYqs2Ii7AnaQQGzei9rZKkKzAItgIYpUiRVCwsFSLiThGUil4le+v3pDmcvjfnAzcBMAfptN+eNpf7yXZKDLbVff8fpIkh5fpJtktMtfoaDs37w/Lcz9uJjkpMuhWksnsvJbkrMhc/eQjwCWX8HsI8IcDfBEJA381QIG6wgxkIAOhhV1hV5iBYKAScYUZCO9ABgpQiYCBSoSBAoQSYaASYSAEqEQYqESQ5OuG6iDNZmgFrlvncaG57miDOnza0s/pYzfNQncFxjlYfU6S14usJOkVmWva2cnDonfgXmpt6Q9m516S2yJz9ZMca13/A32JMBC+RBgoQCUiQCgRBgpQgEqEgUqEgQKEEmGgEmEgBKhEGKhEwEABKhEGQokwUIBKBAuY31AdpdnArEB7G35aaK4hbYB/wxsO4jG9a3r5rAAAAABJRU5ErkJggg==" x="16" y="18" width="56" height="56"
     clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
 
-    <text x="84" y="33" class="repo">fluentui</text>
-    <text x="84" y="49" class="owner">microsoft</text>
+    <text x="84" y="33" class="owner">microsoft</text>
+    <text x="84" y="49" class="repo">fluentui</text>
     <text x="84" y="69" class="title">fix: restore menu list k...</text>
 
     

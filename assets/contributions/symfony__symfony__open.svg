@@ -4,8 +4,8 @@
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .card { fill: #0d1117; }
     .card-tint { fill: #3fb950; stroke: #3fb950; }
-    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
-    .owner { fill: #8b949e; font-size: 11px; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
     .title { fill: #e6edf3; font-size: 12px; }
     .status-icon { fill: #3fb950; }
     .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
@@ -15,8 +15,8 @@
     @media (prefers-color-scheme: light) {
       .card { fill: #ffffff; }
       .card-tint { fill: #1a7f37; stroke: #1a7f37; }
-      .repo { fill: #1f2328; }
-      .owner { fill: #59636e; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
       .title { fill: #1f2328; }
       .status-icon { fill: #1a7f37; }
       .count-pill { fill: #1a7f37; stroke: #1a7f37; }
@@ -34,8 +34,8 @@
   <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
     clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
 
-    <text x="84" y="33" class="repo">symfony</text>
-    <text x="84" y="49" class="owner">symfony</text>
+    <text x="84" y="33" class="owner">symfony</text>
+    <text x="84" y="49" class="repo">symfony</text>
     <text x="84" y="69" class="title">[Translation] Review Kor...</text>
 
     

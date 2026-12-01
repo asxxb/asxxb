@@ -4,8 +4,8 @@
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .card { fill: #0d1117; }
     .card-tint { fill: #a371f7; stroke: #a371f7; }
-    .repo { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
-    .owner { fill: #8b949e; font-size: 11px; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
     .title { fill: #e6edf3; font-size: 12px; }
     .status-icon { fill: #a371f7; }
     .count-pill { fill: #a371f7; fill-opacity: 0.15; stroke: #a371f7; stroke-opacity: 0.4; }
@@ -15,8 +15,8 @@
     @media (prefers-color-scheme: light) {
       .card { fill: #ffffff; }
       .card-tint { fill: #8250df; stroke: #8250df; }
-      .repo { fill: #1f2328; }
-      .owner { fill: #59636e; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
       .title { fill: #1f2328; }
       .status-icon { fill: #8250df; }
       .count-pill { fill: #8250df; stroke: #8250df; }
@@ -34,8 +34,8 @@
   <image href="data:image/jpeg;base64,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" x="16" y="18" width="56" height="56"
     clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
 
-    <text x="84" y="33" class="repo">algo-solut...</text>
-    <text x="84" y="49" class="owner">Huerte</text>
+    <text x="84" y="33" class="owner">Huerte</text>
+    <text x="84" y="49" class="repo">algo-solutions</text>
     <text x="84" y="69" class="title">Fix failing Haskell test...</text>
 
     <rect x="217" y="14" width="25" height="18" rx="9" class="count-pill"/>
