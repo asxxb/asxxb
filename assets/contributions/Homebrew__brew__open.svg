@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="Homebrew/brew (Open): PR #24886 - bundle/remover: anchor entry regex to line start">
+  <title>Homebrew/brew (Open): PR #24886 - bundle/remover: anchor entry regex to line start</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAM5UlEQVR4nOxcC1iVRRp+zwU4yM0boCCCGeIFVPAGmIXhSghG9VRqSiWCayxdTG0zex6fvKxJm2m6XlhTYR+33ExxLUstqXVjFVA44hWVBFsBJUNA4NyYfb55/qEDclxMDpwT5x1++Oeb+Q/zv+ebmW9mvhkFOg5/BOAA4IoQ2NB2PAiASVcugIkiwYa2YSqRt2z5CjZo0CBBZBoAF5HBhrvjWSItX32KnSxQsxUrVzInJyci8SKAIJHJGiEXN2ZGOf2uqKiAQqHA1MfjsPPjT+Dr60tV+2upircMcwDkABglBF2ZwHwA+ry8XBHHgAEDsCM9A97e3h4AdgGwa6GxaS4uLmMkggNFQlclsIaI+OzT3WCMNRHRs1cvvPf+GtjbO4QAWCCJiaztkZMmyT8/8CVUKsfuAP4upXXp8BS1gxs3b2bqwtPNrmenTSNWfwbgBOA7Pz8/diwnl82Y8RzJdQBmig/pylACUA8YMIAdz81rRuC+/Z+Lnnkv/d2RnsHeX/OBkM0TH9DFwREMQBM7dWozAuk+YPBgIouNGTuW99Te3t4UPyoetFR05EhE9MYlRUVFT1JkzJgxQo4ffihG4alTSJgzB1euXEHmXlJGPE6dt8jTlTsRY/wNwJubN23Eh+vWNnUqvr5+/O/oUaNx5Otv6FYtXRYdlC3i5gT1tDEARkgjkPqPtm51LC0pxdJ33oFGo6E88PL2xtmzZ+n2mHgQQDiAWKmHJnOnTKrenwKoFZl+q6Ae9CS1b66uruyhhyawmNhYFhISwuzs7Kid4+3dyOBgfp974iSzt7cXQ70U8ay7uzt7NDKSRU+ZwoKCgphCoRA99woAKvHPfksa6CJV17jQsDDExz+PsPBwPhIRGW7fvo3vvs3ClwcO4NixY5DJZKirq4ODgwO0Wm0SxSdMeBjTn5uBsLBwyOW/tDgV5eVIT0/v/o9dnyzR6XRPAIgGcFWkdxRk4qad0Y0MZ5VKFfbOsuV4LDraOK3VQFW4srKSRiY4pVajprYWQ4cORY8ePUSWVnHmzBm89srLuH79Ok2TjQdwTaRZK4Gk1ZkuLi4x6/+yEcHBwWb4F81B2vjC8/EoKysrADChI9tFc5gx8wGkpL73Z15lhdCccHZ2Rsio0di757M+jDGlNH62SgIdAeyLiYlVJSYlCVmHwN3dHTXV1Th16hSp/LaO0sL2tgMT7Ozsur82f34bsrY/EufOhb29PbW/TwuZNRFI7en82Nip8PD0pDjq6+tx6dIlXL50CQ0NDSKf2UAdTsREvlowXcisyYyhmeWB1OOWlZVh/Ycf4vChg2SOUBo3TaIei0ZKSgo8+/QRz9wz6Iugidlu3bqhd+/e3PQRaRTGjh2LQwcPjpNswwZrIjBUvODTTz0JlUqFhQsX8hei4RrZeWlpadzu+2DtOowaPVo81yacOHECaVs2Iy83F3q9Xmr3PBA7NRYJcxLh6upKIjzo7y/ei24KxfPWYMasVigUb5CmjR8/Hjt37uQNuzGuX7+O6dOn4/jx49i775/o0wZNJPLXrV2LHdu3ITQ0FAkJCdxWpOaBvpQtW7ZQu4fNaWnw9x+E8vJyRP1uEiTD+ivxOdaALfS+vr6+rLq6mplCZWUl8/T0ZE8/8wyfyjqRX8A2btrMXn7lVTbvpZfYn1atYv/Ozm6a5lqwcCEN2djSpUuZwWAQH9OEkpISNmLECNa3b1929Pts9p/jOWIecYYomDVgAIB/UcFXr14t3s0kli1bxtzc3Ni2HTuYj09/elk+tnVwcOD3KpWKLXrjDZaTd4I5Ojqy+Ph48WirKCsr489ETJzIJjz8sCCQJhx2SnOQFh3I40Dr4eHBoqKi2MWLF8V7mcSRI0foBZlcLmfh4eHs0KFDTKPR8LTCwkKWmJjI0wIDg5hSqWSlpaXiUZNITk7mnxkWFsZSUlJYUlISCwwMJFk9gN+LwloaXqFCk0YJAtqCrKwsejEWExPDdDqdEDfDhg0beB4ioS2g/3/t2jUR5YGq/IIFC4RGRolCWwrcAFQnJCSI8rYZVM2papaXlwtRqyBtCg0NFdFfBa1WKzQxSxTcUhBH32xeXp5U1LaH/Px8lpGRIaImoVarWWZmpoj+aqSmphKB2nY22+470GoZu3nzpiinxWLr1q2iGjtZ0lCOejkUFxeLuMUiJydHlPe2kFkCyGOgmno7S8bZs2e5iQNgjSi4JWGeTCZjb7/9NqurqxNltgiQMb99+3bm4+NDVfeM9IVbZFgMwNCzZ08WFxfH3n33XZadnX1PZk17hXPnzrHly5ez4OBgsehE1+cAeovCWiqGAdgjRhT019nZmUVHR7OVK1dyQ5mGcOZAcXExW7x4MRsyZAiRxQ1vaUTzlVQuq5lMiAeQUV5ejry8PHx3KBPqo59B/UMtKqp0fDLBy8sL/v7+GDhwIPkGol+/fnzRiCYDXFxc+BSVo6Mjn6JqbGzkq3C0sHQ3xMfHI3P3x4idNA6RcbMRFxeHyZMno6CgYB2A10Q+a5jOIg2Am5sbYmJiMGVcPxi+v8Q9D8p+1iL/cg1Ol9zG+R/P41x2Pg7sbUDFz1qw1j+rCZmZmZwUETcGTZ0dPHgQMx7xwKbVL0IxNJHE/EsAMFhaYDIOjdLSZ6kQWBKBrYK0yaunA7y8+iAmrAHQ1zdpk1bfiJs1OlRW63CrzoB6jQEN2kY0MoCWgN/fexWLFi1CeHj4HVNj9JORkYHKGzeQPKX53GJSUhJyc3Oj9Hq9qeHbBQDvAfhICCyBQCbm74RAQNZ7CBSeQUCjAfribwBNFYlhr5SjTw8Hfom8xhju54yQV3O5ExJp4siRI0USD7t378a4AFcE+joLEQ+zZ8/GlClTaJlTiHigZqGoqAjbtm0LOHz48FYAxPxLIr2zCTQJhWs/yWxXQObsCaapujNTK+jvrkLOmtGYnnqGt2tktNMSpgAtqj8xsjl5Ap6envD09LwjISQkhE/q7tq1CzNnzpxnMBhoQX61SO/IkUibNRAyWev3bcADfRyxKTkAN27c4DPZQk5Bp9NxLRbxe8G0adMwZw75seNNaTnWcjXwfhHQzxH2Shn1rIiMjCQRqqqqcOvWLbg5eYlszfDFF1/w/FRtBainp167V69eFEVycjLS0tJoRPUoPSLydRaBpjXwPuGsUmLuY15YsmQJSkpK4OPjgz179kAOPZ59yKNFbmDVqlV46623hEPnLwwC3Tdt2tRNrVbzRa+goCAolUpapPIXGTqTQLMi9cWBUNnJsSN9M6pq9Rjl74JDy0ZgkHe3FjmBffv2QZrOnyVkEgYVFRVdoMWoiIgIbmdKBBpvseg0As2mgfRjp5Rj1QsD+UW2Zcv1YGNIzpqVIm6EG/RbrFW3B9qzE2lahhT35sLdyOtotCeB5mfOAmGVGvhbJdCmgfepgWbtRLoCgbBpoE0DbRpo00CbBto00KaBNg20aaBNA20aaNNAmwZ2hAZazYTqvQTygCgoKJgM4Hny2xFyabc894oQAhuBrRCYmpqK0tLSIadPn04XMgq0DrJixQoEBAQ0eTZIs9e3LYFAiwnDhg1DYWEhJ8j4CyUfHOMd81lZWeILP2kJBFqMBopAGmcKtNxJq3cAzrc44MLWify/TuSnn35CYmIijh49qpW2asCmgUYaSB4L6enp1A5yVzm6aAlT+Mbs378ftbW19dKJIofFc51NoGkw1vq9mfD6669jw4YNBulYFJnRReG/AOhkn/UALksyiyDQpAYaasuhcOwBsEaw2zfMroHZ2dn056/363nV0QQ2g/HKLbteCH31VUBP/oFm2gNt94uXluQPoxFxaxmJNNdAt4GAk+TWRj8NVeYhT6aEzC8Oigee4uSZqgVWp4Gwc4by0R1orDgGdu1bsIrjgK6mRab7gIsf5P0iIfeJAhzdTX6h1kTgnW2gXAF53/EAXY16oOoCGmtKwW5dBGqugNX+CGhuAsx4tNUSMkDVCzLn/kB3f8jc/CHvMRhw8hYZOhXtroEmq49cCfQcBnnPYdJufIFGQFsD6GoBg4Z3NJw0uR1g5wTYuwHyeysmmTEt3NqsIkQQf7QnpLNA2/9nzZolNtg8JwpmLaBz8rNo61dERARbv349y8nJYVqtVryfWXDhwgWWnp7OYmNjxSYfOsHtD6JQ5obsTtF9hycAzJXcZh2cnJy4Y/fw4cMRGBjIp5L69+/PT96go0qMj7S7G2j4dfXqVVy+fBnnz5/n7rtk71271nRYG523ulU6k1pjzQSKQAe5PAIgTJqHoy1HfsZbjog82phDvsu0OYa8RWm2hOw4g8HATz6qra3l/tDirBgJdQDomMsTALKlw8Y69Ni7jiCwNdD0SH/p6kunNUmXm5RmJx2IRpawXjp5iGyfm5J3KVVP2qD8o+j1Oxv/GwCOFb+JdWzwhgAAAABJRU5ErkJggg==" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="owner">Homebrew</text>
+    <text x="84" y="49" class="repo">brew</text>
+    <text x="84" y="69" class="title">bundle/remover: anchor e...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="github/squad (Open): PR #2581 - fix(sdk): preserve nested objects and guard null in resolveConflicts">
+  <title>github/squad (Open): PR #2581 - fix(sdk): preserve nested objects and guard null in resolveConflicts</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="owner">github</text>
+    <text x="84" y="49" class="repo">squad</text>
+    <text x="84" y="69" class="title">fix(sdk): preserve neste...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>
