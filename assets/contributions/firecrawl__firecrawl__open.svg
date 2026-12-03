@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="firecrawl/firecrawl (Open): PR #6197 - fix(api): avoid re-matching structured markdown links as bare URLs">
+  <title>firecrawl/firecrawl (Open): PR #6197 - fix(api): avoid re-matching structured markdown links as bare URLs</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="owner">firecrawl</text>
+    <text x="84" y="49" class="repo">firecrawl</text>
+    <text x="84" y="69" class="title">fix(api): avoid re-match...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>
