@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="supabase/supabase (Open): PR #54592 - fix(ui-patterns): carry 60s and 60m rollover in Trace formatMs">
+  <title>supabase/supabase (Open): PR #54592 - fix(ui-patterns): carry 60s and 60m rollover in Trace formatMs</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAIAAAABc2X6AAAFBklEQVR4nOyaTWwbRRTH572x4zi2GyckNpRQSqG0nAAlKCJKVS4ESEQLCMEBBOKOQEDJoXDggAQIEHAIXEDiihBEUEqlKhEqKhICUnKgiG/RFCUkcUxqJ43trHfQLPN2bVqJ2LV3m2Gerc282dnZ/Pb/5r2dKKGenh72fzKkhgE2wAbYABtgA2yADbABNsAG2AAbYAPsHzBuiTIe5FMOUaP5xjE9OhIb2Gll8nPPja+fytAJTRXufGRPbGAnYyzUlUjeexN1awoc27s7ub+XPMa3RKmpI3DLjlT3o7eSF7A1HRgTremDd2JrmDr0BkZIPT0STreTrztw50ODbTdeSZ5nEObU1Ag4Nnht+z195OmucHjbJd2PDQEAdWgNjLHIpc/sw2gLdZxjAFoBpw4Mh7d2kHceA476AHc8MNDWdxV5F501GLit/+rk/f3k6Q4cvrwj9eQdG0pUuPnXMERb0s/ux7aW/xqoyxpOPXF7S08neRevNWY/nLyvP3bzNeRtwBIRHNoFDBgAcARE4OAckVz5RURGLnJnDOD67F8rEyfL2VWay3fgaO/2jgcHyNuQQTTMd3Qp2hDHEIcQApcNp616ql3uDJDwybt6/3z+o+L3szSfjyEduiyZOjBc6xuVHC/1BClgtaoVX0nI1BEBAVDFBMYi6dERFuZ+A0MknD64j8dbqaMWQ8YQ0cOrast4lprLhyJRwQGVB2ROO9QZj15/Bc3lF3D340OR7V3k1WRSJ5mrPUKppEsrTyEyheqEhAwK+QUqaTwZo9l8AW6/uy++Zxd5NRqyClTJBkpPxSzBCFL+QNlQ2LR81k9nabrmA0dv2Nb58CB5NZv8xc8N5pCCd/WUwcyI2TVnhrXv/ij+OEfzNRkYE62pp4Yv7OUBKvWU8joBrCBRQTJSmCl1lbzl5bMLr3xKUzUfOH7LdTzZRl6dRvJyB9VJwhJJLVfKUgrSzVUATJTthRcP1V2H6wEOb01Ss04DBHQrDSpOqR7gv5nRYXaVB1h651ihrgpcP7CVWaFmvUYpl/KQu0xlraogVOlcBTNAfvJk7pNpmsUv4JXPf7CLFnl1mkq+FKiuhoq2shrRGi79Mp95c4Im8BG4vJhfeO2IKF0Ys8xMTEF6GsqQpnUrn4h6EAB2vjD/wiFRKtP1zNd36bNf/Hz614X43t2hrgT11WCCA3S1umCUkLzF7EW108WEmH/5sLWYpwnqNwjk34chEYmP3uZUYFWZ5G5BFWTqoTZyzL57PPfxCbra95BuwMcWSlBQIc0okj2FKV2tHv+pUbTBAQsvSxGhesGq/DCA0sxSZmyiMTcNEFiU7eqlqxRVWyJURcteKSy+dFgUrQbeOyCFbeGiUopCVr1JAMEybxy15s/QNZscuGq7JyEZuKgyMcPye18Wpmfogs0OLIT7ckWQivafJb321W+58RMNvmmwCtMCdnmV1IBgzS4vjU3SUD2AZeKSlYmB2hUyqkz22nrm1SOiuE7jdAFWO/vqYsQYy45NWnNnmnLLgBW2vcrkZubc+FTh21M0QjNgrzA5SRmhMD2T/3CKTusHTLtima4RrPlc9q3P6ISOwGB7lUkUrezrR8VaiU7qCGyvllThZWz57WPW7DKd0RR45YMpsVoUZTv3/teFb36n7qZbMPthZc5fdlhZkK+1wmqT6C9t0MBBmAE2wAbYABtgA2yADbABNsAG2AAb4PMB/z0AMd8FCx8m4SAAAAAASUVORK5CYII=" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="owner">supabase</text>
+    <text x="84" y="49" class="repo">supabase</text>
+    <text x="84" y="69" class="title">fix(ui-patterns): carry...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>
