@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="aws-powertools/powertools-lambda-typescript (Open): PR #6053 - fix(kafka): handle undefined schemaMetadata in protobuf deserializer">
+  <title>aws-powertools/powertools-lambda-typescript (Open): PR #6053 - fix(kafka): handle undefined schemaMetadata in protobuf deserializer</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="owner">aws-powertools</text>
+    <text x="84" y="49" class="repo">powertools-lambda-type...</text>
+    <text x="84" y="69" class="title">fix(kafka): handle undef...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>
