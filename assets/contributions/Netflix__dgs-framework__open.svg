@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="Netflix/dgs-framework (Open): PR #2390 - fix: respect trivial = true when @DgsData/@DgsQuery omits field name">
+  <title>Netflix/dgs-framework (Open): PR #2390 - fix: respect trivial = true when @DgsData/@DgsQuery omits field name</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="owner">Netflix</text>
+    <text x="84" y="49" class="repo">dgs-framework</text>
+    <text x="84" y="69" class="title">fix: respect trivial = t...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="pytest-dev/pytest-qt (Open): PR #697 - Stop Qt log capture even when test setup fails or skips">
+  <title>pytest-dev/pytest-qt (Open): PR #697 - Stop Qt log capture even when test setup fails or skips</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAJ/UlEQVR4nOyaC3QTVRrH55VMpjPNgzRpS1NKQ6HQtGUhlCZtwUeptqggqEVRWVeKLBZXj7q6i2cVjyji6h7kqNizsqBC11NFFm1RUKAs0bXvprFd2LSAaUtrSpo0SdNJMsnsmZ7erCisPKRKe7+PYe73v9/MTX9nvrm36SV4nkegXbphoAEBQoAQIAQIAUKAECAECAFCgBAgBAgBQoDjBCABGqNpfWyIrj8T0II4RoI7Z8ocZwbZ5qlAwzFmQErM6g3aalKBhoppDxaT3s021EwHGhZFeyVzDCdBPC4AHnNxKY/XDWwCcV4s+fmLGS0f2nqf+DPQSJH2Szp681vs/mcjGjYhqVGc9+xm50vPRDRiUrJZMsfwJIhH29Cf4+us1tbWGX6/nwHx5VpCQoI1NjbWBeIx/QSazWZ9WVlZPYh/CtNoNPvWrVt3E4jHNECNRtOekZFRFgqFooF2uTZ9+vQq0B4XJWx1c/G7TvgWgjglmrAuTTj5db/7gyVAIzDVKTVVXBeo3X4H0FBa2U2kLDK5y7cvAxquUPZI775/H4jHBcBPutjrFn5+5hCICxMk77w79/Bf2jvvbAYaJZ6xJ12++wnv6/OtQMNU0z4nC/9acvqW+aeAJpqSejih8uj1IIbrwKtsHQgBQoAQIAQ4ngESP9O4l2xEvKZXXfb3XBBjUfQAaEOAFwAQoxl/1Pz8L0EMS/gqL2H4DhzL70CUUfdIip6/NRJT8j7QhgAvACAWpRgkDSV7QQxLeAyWMJxE4CQCJ5HhSURMaOwTZLe/8r84wQLaEOAFAJTSxh4pbXwcxLCEx0kJQ4CXCfBn+UrfEwyjNm8IBzEjQsNJDBEGMQT4IwBhCcMSjpQwBAgBQoAQIAT4CwD4jZdjij7re+MbLycF2pWyPzUOlOzsGMwD8ZgAWH7Ct+TTbv8aL8fTQLsSNuBH0JfavM+1e0JpQBvV34WHhobELpdrklwut1EUFWhra5vhcrnSaJrunjJlSg3DMPxInsjlciURBDGkUqm6wfXAnE6nkmVZBcMwdi8eFd7Z4SsR9HY3l4wgCE1iqC9FSpwG+YJX97LTW91cmlqEua6Jk5jUFBYAfcAGAmGiutdv6BoMxaspzJMmEzXqFCI76H/juGdZgOPj7GxI3eoKpgjaJBq3RYt+eK8rspBuaGhI37Ztm2Xp0qWLamtrf93V1XUb6JPL5ea1a9feOnHixFMul0v89NNPC+DQDRs2xEmlUg7kCb5x48aPOzs7b7753lWFyzrU27wcnwD6BE+TEftbl8QVjuzmki2rduxq6g9G9gCSGNr9mkG2omQaE9mkVPENa1xlcrznDvKTgIYgSPj2JOrF969TPqXb01vRNsBFdnsB37dAqSvSUG0gHpUS3r1793aCIJCVK1fOLy0tnZmbm/uUy+XSbdmypcrn84nlcnlAp9P9jeM4pcViWQCuE9xutytsNluBQqFoyM6ccaTiWuWSSTTWKPRtNcoX7lsQM/fNHMXvQP5d1f3bm/oD1z+Wxjyyb4Ey8w2j4haaQEKrvnB+fPA0my7kOPxh0b3Vjg/DPEK+laO4RYBScc2E/NXT6BdvTJB8IeS8nCV77o8ZzMNCe7k2aqMwjnDMUYpPgLGueAkDpyjK89BDDy2jKCokxDqdrsXhcEw+duzYqubm5oKcnJyqgoKCMrPZ/HhLS8ttubm5n4JrzWZzIYqiZFZW1g4lLWGLaKSOEWEeBAkj82LJZp1c1ANy99qGMhv6A0vun0o/8/Jc+asjsmUoGBI/Vu/e/Zx54LH8iZLf9A6F4gM8H2dUkrtXTqMrR/La7kiOijyhRRrKAp70qVLiVJFGUgf6Rn0SSU5OPgzgAUtPTx/e6NjZ2ZklnLVa7QmVSnX0+PHjN7Esi4I8i8VyI4IgnF6vrwDa+ezAaf/wRszFGuqsTZTXxlE1QqOpnzMIZ5UEP01iiP3It/6FW9o8o7bd95IBSiSSs17wwj+ZTGYTzn19ffFAMxqNOwKBQLzZbJ4nxMFgELXZbDeoVKqDiYmJkZf7+byPDQ2/6BcfdlSiO7q6waGv/HZ4n7U7wCuEs1qCca9kye4hMYR9uHagMuWD3urX/+1dxIYQ9Hu3/EntkksYQZBzzT6h79/XaDRWVFVVba6rq7svOzv7nxaLZZ4ANC8v71GQ8yNGCv8v11LlShIfBGLEeD6ilc6I/uyGBEnKK18PPrjrxOCatTWuvRta3E0f5ccUZ8WI20HeLwWgEjSAcRwXJ5ylUqkDaDKZzJeamvqP1tbWOzweT2lNTc2dPM+7DQbDHpDz/4zE0F7hvEJL77hRI2kB+vlsqlTU/2aOfMOmOdJNpbWu3+9q9z3/gMm5uenW2JtBzi+ihK1W61zQBma1Wod3TSmVylagCZ6ZmfkhiqJMTU3N9Var9aaUlJQD0dHR/u89z+FzfSaDWnRUaHzUzRYA7UJMJsaCO/MmvKCJwpqanQEd0IVlzch4l/yzf9cv+SZer1dfWVl5N4itVmtybW3tGgRB2KysrE+ALrherz8gPHWHDh0qYVl2UmZm5segD5hKgg0/af+y+zOBJvg9WnofI0ZPbTvuXfdu+1A20FkEQfZ3DaV92s3OFOJGR2DKRzbfLPY7q81WZ1Ddx4YTU6REZFaXitCRcYJnjTPqJTx58uSK/fv3v2YymZ4kSdJpt9vnIAgiWrx48Wq1Wn3W5EDTNKvX699pbGx8kOd5/8yZM8EyI2J3JtNvH+kNLCv9ylW+yeKtj6OwM0cXqu+SiTFuZ96E5cXVjj0rTI6vHqlF2yeQuLfdw00U5o5nfhVdWpggMXd4uNTi6v4qhnB2xVH4cQThRe0ebpbwmZ7MkD4PxslRUZYYErMc6Bl6IOn90zoxhuJbsuUPF2moBpBzMYavX78etC/Ienp61E1NTQ/OmjXrveXLl5e43W4KwzCJVqs9WFxc/Nvs7OzPQO53jWVZd0tLy8rExMS9hYWFbwMd2JwYcYdGiptECIoxOO5fkEAenBdLNgl902WirvtSospIHLPJxViYITCXQSX+4oFU+oXV05j3JDjKa6Lwk5oovFmEYz6GQNGkaKL/2jhyz6sGxerFiVRkvUfiCFIQL9k7yIV5isTw1GjRf5YkUZ8oSdwLci7KhD8qXcxRX1+fvmbNGn7r1q3rz9V/vqO8vPwPwnXV1dW3nav/aj1+khfpj7nP58OEZQxBEI7Zs2dXniftqjTi8m9xbvd6vWhHR8e8cDgcNJlMK1iWTc3Pz3/0B7MvBHhugB6PBy8rKzsyEoYzMjJeW7Ro0eaReMz4RX+d5XQ6mZMnT86Ty+VWrVZ73tU9x3GIxWKZzfN8DE3THampqR2gb1wDhH62Y6M4FgQIAUKAECAECAFCgBAgBAgBQoAQIAQIAUKAECAECAFeJsD/DgB1VY7lprxftgAAAABJRU5ErkJggg==" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="owner">pytest-dev</text>
+    <text x="84" y="49" class="repo">pytest-qt</text>
+    <text x="84" y="69" class="title">Stop Qt log capture even...</text>
+
+    
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>
