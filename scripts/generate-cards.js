@@ -288,6 +288,7 @@ async function main() {
 
       const status = d.merged_at ? "Merged" : d.state === "open" ? "Open" : "Closed";
       const date = d.merged_at || d.closed_at || d.created_at;
+      const sortDate = d.merged_at || d.closed_at || d.updated_at;
 
       return {
         owner,
@@ -298,6 +299,7 @@ async function main() {
         status,
         color: STATUS[status].color,
         date,
+        sortDate,
         updated: d.updated_at,
         additions: d.additions ?? 0,
         deletions: d.deletions ?? 0,
@@ -328,7 +330,7 @@ async function main() {
 
   const groups = Array.from(groupMap.values());
   for (const g of groups) {
-    g.prs.sort((a, b) => new Date(b.updated) - new Date(a.updated));
+    g.prs.sort((a, b) => new Date(b.sortDate) - new Date(a.sortDate));
     g.latest = g.prs[0];
   }
 
@@ -340,7 +342,7 @@ async function main() {
     const aFeat = featured.has(a.owner.toLowerCase()) ? 0 : 1;
     const bFeat = featured.has(b.owner.toLowerCase()) ? 0 : 1;
     if (aFeat !== bFeat) return aFeat - bFeat;
-    return new Date(b.latest.updated) - new Date(a.latest.updated);
+    return new Date(b.latest.sortDate) - new Date(a.latest.sortDate);
   });
 
   const shown = groups.slice(0, MAX_CARDS);
