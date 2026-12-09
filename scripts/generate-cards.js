@@ -245,15 +245,31 @@ async function main() {
 
   fs.mkdirSync(OUTPUT, { recursive: true });
 
-  const searchUrl = new URL(`${API}/search/issues`);
-  searchUrl.searchParams.set("q", `author:${USER} type:pr is:public`);
-  searchUrl.searchParams.set("sort", "updated");
-  searchUrl.searchParams.set("order", "desc");
-  searchUrl.searchParams.set("per_page", "100");
+  const allItems = [];
+  const seenIds = new Set();
 
-  const results = await get(searchUrl.toString());
+  for (let page = 1; page <= 10; page++) {
+    const searchUrl = new URL(`${API}/search/issues`);
+    searchUrl.searchParams.set("q", `author:${USER} type:pr is:public`);
+    searchUrl.searchParams.set("sort", "updated");
+    searchUrl.searchParams.set("order", "desc");
+    searchUrl.searchParams.set("per_page", "100");
+    searchUrl.searchParams.set("page", String(page));
 
-  const candidates = results.items.filter(item => {
+    const results = await get(searchUrl.toString());
+    for (const item of results.items) {
+      if (!seenIds.has(item.id)) {
+        seenIds.add(item.id);
+        allItems.push(item);
+      }
+    }
+
+    if (results.items.length < 100 || page * 100 >= Math.min(results.total_count, 1000)) {
+      break;
+    }
+  }
+
+  const candidates = allItems.filter(item => {
     const [owner, repo] = item.repository_url.split("/").slice(-2);
     const full = `${owner}/${repo}`.toLowerCase();
 
