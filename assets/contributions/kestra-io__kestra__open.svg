@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" role="img" aria-label="kestra-io/kestra: 2 open PRs, latest: fix(flows): format DATE, TIME and DATETIME values in inputs wizard recap">
+  <title>kestra-io/kestra: 2 open PRs, latest: fix(flows): format DATE, TIME and DATETIME values in inputs wizard recap</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card { fill: #0d1117; }
+    .card-tint { fill: #3fb950; stroke: #3fb950; }
+    .owner { fill: #f0f6fc; font-size: 15px; font-weight: 600; }
+    .repo { fill: #8b949e; font-size: 11px; }
+    .title { fill: #e6edf3; font-size: 12px; }
+    .status-icon { fill: #3fb950; }
+    .count-pill { fill: #3fb950; fill-opacity: 0.15; stroke: #3fb950; stroke-opacity: 0.4; }
+    .count-text { fill: #3fb950; font-size: 10px; font-weight: 600; }
+    .avfallback { fill: #21262d; }
+    .initial { fill: #f0f6fc; font-size: 22px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #ffffff; }
+      .card-tint { fill: #1a7f37; stroke: #1a7f37; }
+      .owner { fill: #1f2328; }
+      .repo { fill: #59636e; }
+      .title { fill: #1f2328; }
+      .status-icon { fill: #1a7f37; }
+      .count-pill { fill: #1a7f37; stroke: #1a7f37; }
+      .count-text { fill: #1a7f37; }
+      .initial { fill: #1f2328; }
+      .avfallback { fill: #eaeef2; }
+    }
+  </style>
+
+  <rect class="card" x="0.5" y="0.5" width="279" height="91" rx="12"/>
+  <rect class="card-tint" x="0.5" y="0.5" width="279" height="91" rx="12" fill-opacity="0.06" stroke-opacity="0.5"/>
+
+  <g>
+    <clipPath id="av"><rect x="16" y="18" width="56" height="56" rx="12"/></clipPath>
+  <image href="data:image/png;base64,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" x="16" y="18" width="56" height="56"
+    clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+
+    <text x="84" y="33" class="owner">kestra-io</text>
+    <text x="84" y="49" class="repo">kestra</text>
+    <text x="84" y="69" class="title">fix(flows): format DATE,...</text>
+
+    <rect x="217" y="14" width="25" height="18" rx="9" class="count-pill"/>
+    <text x="229.5" y="23" dominant-baseline="central" text-anchor="middle" class="count-text">x2</text>
+    <svg x="248" y="14" width="18" height="18" viewBox="0 0 16 16" class="status-icon">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </svg>
+  </g>
+</svg>
