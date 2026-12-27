@@ -33,7 +33,7 @@
 <!-- CONTRIBUTIONS:START -->
 ## Open-source contributions
 
-**32 merged · 34 open · 13 closed**
+**32 merged · 33 open · 14 closed**
 
 <table>
 <tr><td width="33%" align="center"><a href="https://github.com/gql-go/graphql/pull/85"><img src="./assets/contributions/gql-go__graphql__merged.svg" alt="gql-go/graphql (Merged): PR #85 - feat: add Result.ErrorsJoined" width="100%" /></a></td><td width="33%" align="center"><a href="https://github.com/NVIDIA/cudaq-pulse/pulls?q=is%3Apr+author%3Aasxxb+is%3Amerged"><img src="./assets/contributions/NVIDIA__cudaq-pulse__merged.svg" alt="NVIDIA/cudaq-pulse: 3 merged PRs, latest: Report missing script or module in one line from CLI launcher" width="100%" /></a></td><td width="33%" align="center"><a href="https://github.com/microsoft/fluentui/pull/36871"><img src="./assets/contributions/microsoft__fluentui__merged.svg" alt="microsoft/fluentui (Merged): PR #36871 - fix: restore menu list keyboard navigation after reconnect" width="100%" /></a></td></tr>
